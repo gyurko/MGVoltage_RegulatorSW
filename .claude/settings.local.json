@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/gyurk/Desktop/Projects/Personal/Voltage Regulator/MGVoltage_RegulatorSW/**)",
+      "Bash(grep -E \"\\\\.\\(lck|bak|sch|sch-bak\\)$|~$\")"
+    ]
+  }
+}
